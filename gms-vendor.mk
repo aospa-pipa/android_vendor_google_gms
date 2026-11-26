@@ -99,21 +99,16 @@ PRODUCT_PACKAGES += \
     GooglePrintRecommendationService \
     GooglePackageInstaller \
     CalculatorGoogle \
-    CalendarGoogle \
     Chrome64 \
     DeskClockGoogle \
-    Drive \
     Gemini \
-    Gmail2 \
     GoogleContacts \
     GoogleLocationHistory \
     LatinImeGoogle \
-    Maps \
     Photos \
     SpeechServicesByGoogle \
     TrichromeLibrary64 \
     WebViewGoogle64 \
-    YouTube \
     talkback \
     AndroidAutoStub \
     ConfigUpdater \
